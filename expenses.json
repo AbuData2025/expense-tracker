@@ -1,0 +1,14 @@
+[
+    {
+        "amount": 1000.0,
+        "category": "burger king",
+        "description": "whopper with cheese",
+        "date": "2025-10-21 14:09:15"
+    },
+    {
+        "amount": 100.0,
+        "category": "electronics",
+        "description": "charger cable",
+        "date": "2025-10-21 14:10:04"
+    }
+]
